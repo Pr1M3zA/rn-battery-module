@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["RnBatteryModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.rnbatterymodule.RnBatteryModule"]
+  }
+}
